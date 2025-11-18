@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly Planner</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      margin: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .planner {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 15px; /* margin between boxes */
+    }
+
+    .day {
+      background-color: #fff;
+      border: 2px solid #4a90e2; /* border */
+      border-radius: 8px;
+      padding: 15px; /* padding inside */
+      margin: 5px; /* margin outside */
+      box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .day h2 {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+      color: #4a90e2;
+    }
+
+    .day ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .day ul li {
+      background-color: #eaf4ff;
+      margin-bottom: 8px; /* margin between tasks */
+      padding: 8px; /* padding inside task */
+      border: 1px solid #cce0ff;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <h1>📅 Weekly Planner</h1>
+  <div class="planner">
+    <div class="day">
+      <h2>Monday</h2>
+      <ul>
+        <li>Team Meeting</li>
+        <li>Finish Report</li>
+      </ul>
+    </div>
+    <div class="day">
+      <h2>Tuesday</h2>
+      <ul>
+        <li>Client Call</li>
+        <li>Code Review</li>
+      </ul>
+    </div>
+    <div class="day">
+      <h2>Wednesday</h2>
+      <ul>
+        <li>Project Planning</li>
+        <li>Gym</li>
+      </ul>
+    </div>
+    <div class="day">
+      <h2>Thursday</h2>
+      <ul>
+        <li>Design Review</li>
+        <li>Write Documentation</li>
+      </ul>
+    </div>
+    <div class="day">
+      <h2>Friday</h2>
+      <ul>
+        <li>Deploy Update</li>
+        <li>Team Lunch</li>
+      </ul>
+    </div>
+    <div class="day">
+      <h2>Saturday</h2>
+      <ul>
+        <li>Family Time</li>
+        <li>Shopping</li>
+      </ul>
+    </div>
+    <div class="day">
+      <h2>Sunday</h2>
+      <ul>
+        <li>Relax</li>
+        <li>Plan Next Week</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
